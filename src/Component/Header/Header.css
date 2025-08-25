@@ -1,0 +1,8 @@
+.header-component {
+	display: flex;
+	justify-content: space-between;
+	padding-inline: 2rem;
+	align-items: center;
+	background-color: #1e293b;
+	color: #ffffff;
+}
