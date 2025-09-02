@@ -1,0 +1,35 @@
+.post-container {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 20px;
+	padding: 20px;
+}
+
+.user-post {
+	background-color: #fff;
+	border-radius: 12px;
+	padding: 20px;
+	width: 300px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+	cursor: pointer;
+}
+
+.user-post:hover {
+	transform: translateY(-5px) scale(1.02);
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.user-post h3 {
+	color: #05404e; /* Tumhara theme color */
+	font-size: 18px;
+	margin-bottom: 10px;
+}
+
+.user-post p {
+	font-size: 15px;
+	line-height: 1.6;
+	color: #333;
+	margin-bottom: 8px;
+}
